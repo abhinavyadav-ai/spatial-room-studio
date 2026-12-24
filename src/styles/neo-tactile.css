@@ -1,0 +1,351 @@
+/* ==========================================================================
+   NEO-TACTILE DESIGN SYSTEM
+   Scoped exclusively under .neo-tactile-page so HomePage, CinemaLounge,
+   Left Sidebar, and Right Panel preserve their Dark Royal Violet identity.
+   ========================================================================== */
+
+.neo-tactile-page {
+  --nt-canvas-top: #0e131b;
+  --nt-canvas-mid: #131b27;
+  --nt-canvas-bottom: #18212f;
+  --nt-cobalt: #315efb;
+  --nt-cobalt-hi: #4f80ff;
+  --nt-cyan: #2ee6ff;
+  --nt-cyan-soft: #38e8ff;
+  --nt-ink-dark: #121a26;
+  --nt-ink-muted: #46556b;
+
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 12% 6%, rgba(79, 128, 255, 0.16), transparent 44%),
+    radial-gradient(circle at 86% 88%, rgba(46, 230, 255, 0.08), transparent 46%),
+    linear-gradient(155deg, var(--nt-canvas-top) 0%, var(--nt-canvas-mid) 54%, var(--nt-canvas-bottom) 100%);
+  color: #f1f5f9;
+  font-family: 'DM Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.neo-tactile-page :is(button, a, input, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--nt-cyan);
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   1. Frosted Slate-Navy Glass Shells (GPU-Safe)
+   -------------------------------------------------------------------------- */
+.nt-shell {
+  background: linear-gradient(145deg, rgba(160, 185, 215, 0.15) 0%, rgba(22, 30, 44, 0.84) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 28px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 8px 20px rgba(0, 0, 0, 0.36);
+}
+
+/* Zero full-viewport framebuffer blur on page hero shells (GPU-safe) */
+.nt-shell-hero {
+  background: linear-gradient(145deg, rgba(168, 194, 226, 0.18) 0%, rgba(22, 30, 44, 0.86) 100%);
+  border: 1px solid rgba(46, 230, 255, 0.24);
+  border-radius: 28px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 10px 22px rgba(0, 0, 0, 0.38);
+}
+
+.nt-card-dark {
+  background: linear-gradient(160deg, rgba(145, 172, 206, 0.11) 0%, rgba(19, 27, 40, 0.86) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 22px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   2. Frosted Light-Pearl Ceramic Cards & Select Dropdowns (WCAG >= 4.5:1)
+   -------------------------------------------------------------------------- */
+.nt-card-pearl {
+  background: linear-gradient(180deg, rgba(242, 246, 252, 0.96) 0%, rgba(220, 229, 242, 0.94) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  color: var(--nt-ink-dark);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 6px 16px rgba(3, 8, 16, 0.32);
+}
+
+.nt-pearl-sub {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(232, 239, 249, 0.85) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  color: var(--nt-ink-dark);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+}
+
+.nt-select-pearl {
+  background: linear-gradient(180deg, #f4f7fc 0%, #dde6f2 100%);
+  color: var(--nt-ink-dark);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  transition: transform 0.16s ease, opacity 0.16s ease;
+}
+
+.nt-select-pearl:hover {
+  border-color: rgba(46, 230, 255, 0.65);
+}
+
+.nt-select-pearl option {
+  background-color: #eef3fa;
+  color: #121a26;
+}
+
+.nt-input-recessed {
+  background: linear-gradient(180deg, rgba(10, 15, 24, 0.92) 0%, rgba(17, 25, 38, 0.88) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+
+.nt-input-recessed::placeholder {
+  color: #94a3b8;
+}
+
+.nt-input-recessed:focus {
+  border-color: var(--nt-cyan);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(46, 230, 255, 0.2);
+}
+
+/* --------------------------------------------------------------------------
+   3. Tactile Soft-3D Buttons & Active Pills
+   -------------------------------------------------------------------------- */
+.nt-pill {
+  background: linear-gradient(180deg, #f4f7fc 0%, #dde5f0 100%);
+  color: #162030;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
+  transition: transform 0.16s ease, opacity 0.16s ease;
+}
+
+.nt-pill:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.nt-pill:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.nt-pill-active {
+  background: linear-gradient(180deg, var(--nt-cobalt-hi) 0%, var(--nt-cobalt) 100%);
+  color: #ffffff;
+  border: 1px solid rgba(154, 196, 255, 0.58);
+  box-shadow: 0 6px 16px rgba(49, 94, 251, 0.42);
+  transition: transform 0.16s ease, opacity 0.16s ease;
+}
+
+.nt-pill-active:hover:not(:disabled) {
+  transform: translateY(-1px);
+  opacity: 0.96;
+}
+
+.nt-pill-active:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.nt-chip-dark {
+  background: linear-gradient(180deg, rgba(35, 47, 68, 0.92) 0%, rgba(19, 27, 40, 0.96) 100%);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.34);
+  transition: transform 0.16s ease, opacity 0.16s ease;
+}
+
+.nt-chip-dark:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: rgba(46, 230, 255, 0.42);
+  color: #ffffff;
+}
+
+.nt-pill-danger {
+  background: linear-gradient(180deg, #ff5e77 0%, #dc2646 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 178, 190, 0.52);
+  box-shadow: 0 6px 16px rgba(220, 38, 70, 0.35);
+}
+
+.nt-pill-emerald {
+  background: linear-gradient(180deg, #34d399 0%, #059669 100%);
+  color: #042f1e;
+  border: 1px solid rgba(167, 243, 208, 0.65);
+  box-shadow: 0 6px 16px rgba(16, 185, 129, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   4. Recessed Hardware Bay & Cyan Active Halo
+   -------------------------------------------------------------------------- */
+.nt-recessed {
+  background: linear-gradient(180deg, rgba(10, 15, 24, 0.9) 0%, rgba(18, 26, 40, 0.88) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+
+.nt-cyan-ring {
+  border-color: rgba(46, 230, 255, 0.72) !important;
+  box-shadow: 0 0 12px rgba(46, 230, 255, 0.28) !important;
+}
+
+/* --------------------------------------------------------------------------
+   5. Chunky 3D Hardware Toggle Switch
+   -------------------------------------------------------------------------- */
+.nt-toggle {
+  position: relative;
+  width: 52px;
+  height: 28px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #212c3d 0%, #314056 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: transform 0.18s ease, opacity 0.18s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.nt-toggle[data-checked='true'] {
+  background: linear-gradient(180deg, #4f80ff 0%, #2660f5 55%, #2ee6ff 125%);
+  border-color: rgba(128, 222, 255, 0.65);
+  box-shadow: 0 4px 12px rgba(46, 230, 255, 0.3);
+}
+
+.nt-toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 28%, #ffffff 0%, #e5edf8 60%, #c1cee0 100%);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    0 3px 7px rgba(0, 0, 0, 0.45),
+    inset 0 1px 1px #ffffff;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nt-toggle[data-checked='true'] .nt-toggle-thumb {
+  transform: translateX(24px);
+}
+
+/* --------------------------------------------------------------------------
+   6. Neo-Tactile Sliders (Horizontal & Vertical)
+   -------------------------------------------------------------------------- */
+.neo-tactile-page input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    90deg,
+    var(--nt-cobalt) 0%,
+    var(--nt-cyan-soft) var(--nt-pct, 0%),
+    rgba(13, 20, 32, 0.72) var(--nt-pct, 0%),
+    rgba(13, 20, 32, 0.72) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+
+.neo-tactile-page input[type='range']:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.neo-tactile-page input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 34% 28%, #ffffff 0%, #e4ecf8 60%, #bac7da 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition: transform 0.14s ease, opacity 0.14s ease;
+}
+
+.neo-tactile-page input[type='range']:not(:disabled):hover::-webkit-slider-thumb {
+  transform: scale(1.16);
+}
+
+.neo-tactile-page input[type='range']::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 34% 28%, #ffffff 0%, #e4ecf8 60%, #bac7da 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.5),
+    0 0 10px rgba(46, 230, 255, 0.38);
+  cursor: pointer;
+}
+
+/* Pearl-card range track slightly darker inset contrast */
+.nt-card-pearl input[type='range'] {
+  background: linear-gradient(
+    90deg,
+    var(--nt-cobalt) 0%,
+    var(--nt-cyan-soft) var(--nt-pct, 0%),
+    rgba(22, 32, 48, 0.22) var(--nt-pct, 0%),
+    rgba(22, 32, 48, 0.22) 100%
+  );
+  border-color: rgba(18, 26, 38, 0.14);
+  box-shadow: inset 0 1.5px 3px rgba(15, 23, 42, 0.28);
+}
+
+/* --------------------------------------------------------------------------
+   7. Radial Cyan-White Dotted Loader
+   -------------------------------------------------------------------------- */
+@keyframes nt-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.nt-dotted-spinner {
+  animation: nt-spin 1.8s linear infinite;
+}
+
+/* --------------------------------------------------------------------------
+   8. Tactile Spring Press & Live DJ FX Hardware Pads (GPU-composited only)
+   -------------------------------------------------------------------------- */
+.nt-pill,
+.nt-pill-active,
+.nt-chip-dark {
+  transition: transform 100ms cubic-bezier(0.22, 1, 0.36, 1), opacity 140ms ease;
+}
+
+.nt-pill:active:not(:disabled),
+.nt-pill-active:active:not(:disabled),
+.nt-chip-dark:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.nt-fx-pad {
+  transition: transform 100ms cubic-bezier(0.22, 1, 0.36, 1), opacity 140ms ease;
+  will-change: transform;
+}
+
+.nt-fx-pad:active:not(:disabled),
+.nt-fx-pad[data-active='true'] {
+  transform: scale(0.96);
+}
+
+body.fx-off .nt-pill:active:not(:disabled),
+body.fx-off .nt-pill-active:active:not(:disabled),
+body.fx-off .nt-chip-dark:active:not(:disabled),
+body.fx-off .nt-fx-pad:active:not(:disabled) {
+  transition-duration: 0ms;
+}
