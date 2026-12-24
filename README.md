@@ -10,11 +10,13 @@ Desktop high-fidelity spatial audio workstation, real-time Web Audio DSP engine,
 
 ## Screenshots
 
-> Drop screenshots into `docs/screenshots/` using the filenames below before publishing to GitHub.
-
-| Home & Discovery | Audio Studio & DSP | Cinema Lounge |
+| Home & Trending | Audio Studio (EQ & DSP) | Cinema Lounge |
 | :---: | :---: | :---: |
-| ![Home](docs/screenshots/home.png) | ![Audio Studio](docs/screenshots/studio.png) | ![Cinema Lounge](docs/screenshots/cinema-lounge.png) |
+| ![Home](docs/screenshots/home.jpg) | ![Audio Studio](docs/screenshots/studio.jpg) | ![Cinema Lounge](docs/screenshots/cinema-lounge.jpg) |
+
+<p align="center">
+  <img src="docs/screenshots/cinema-carousel.png" alt="Cinema Carousel" width="760" />
+</p>
 
 ---
 
